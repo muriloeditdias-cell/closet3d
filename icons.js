@@ -1,0 +1,16 @@
+// Ícones próprios em traço, 24x24.
+const P = {
+  inicio: 'M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z', closet: 'M12 9c0-2 2-2 2-4a2 2 0 0 0-4 0M12 9 3 16c-1 1 0 3 1 3h16c1 0 2-2 1-3z', provador: 'M12 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6M7 21v-6a5 5 0 0 1 10 0v6M3 6V4a1 1 0 0 1 1-1h2M18 3h2a1 1 0 0 1 1 1v2',
+  looks: 'm12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16v4M17 18h4', favoritos: 'M12 20S4 15 4 9a4.2 4.2 0 0 1 8-2 4.2 4.2 0 0 1 8 2c0 6-8 11-8 11', config: 'M4 7h10M18 7h2M4 17h2M10 17h10M14 7a2 2 0 1 0 4 0 2 2 0 0 0-4 0M6 17a2 2 0 1 0 4 0 2 2 0 0 0-4 0',
+  cabelo: 'M6 21V11a6 6 0 0 1 12 0v10M6 12c4 0 7-2 8-5 1 3 2 4 4 5M9 21v-6M15 21v-6', rosto: 'M12 3c4 0 6 3 6 7s-3 11-6 11-6-7-6-11 2-7 6-7M18 10h1.500v3M6 10H4.500v3', oculos: 'M2 10h2M20 10h2M4 10h6v2a3 3 0 0 1-6 0zM14 10h6v2a3 3 0 0 1-6 0zM10 10.500c1-1 3-1 4 0',
+  brincos: 'M12 3v4M12 7a5 5 0 1 1 0 11 5 5 0 0 1 0-11', colares: 'M4 4c0 8 4 12 8 12s8-4 8-12M12 16l2 2-2 3-2-3z', piercings: 'M16 6a6 6 0 1 0 2 7M18 5.500a1.500 1.500 0 1 0 .1 0M18 13a1.500 1.500 0 1 0 .1 0',
+  blusas: 'M8 4 3 7l2 5 2-1v9h10v-9l2 1 2-5-5-3c-1 3-7 3-8 0', jaquetas: 'M8 4 3 8v11h4v-8M16 4l5 4v11h-4v-8M8 4l4 4 4-4M7 11v9h10v-9M12 8v12', vestidos: 'M9 3v4l1 4-5 9h14l-5-9 1-4V3M9 6c1 2 5 2 6 0', calcas: 'M7 3h10l1 18h-4l-2-11-2 11H6zM7 6h10',
+  saias: 'M8 5h8l4 14H4zM8 5l-.500 3M12 9v10', shorts: 'M6 6h12l2 11h-6l-2-5-2 5H4zM6 9h12', cintos: 'M2 9h20v6H2zM9 7h6v10H9zM12 12h4', bolsas: 'M5 10h14l1 10H4zM8 10V8a4 4 0 0 1 8 0v2', pulseiras: 'M3 12c0-3 4-5 9-5s9 2 9 5-4 5-9 5-9-2-9-5M3 12v2c0 3 4 5 9 5s9-2 9-5v-2',
+  aneis: 'M12 8a6 6 0 1 1 0 13 6 6 0 0 1 0-13M9 4h6l1 2-4 3-4-3z', meias: 'M8 3h7v9l4 4c1 2-1 5-4 5L8 15zM8 6h7', tenis: 'M3 8v9h18v-2c0-2-2-3-4-3l-5-4-2 2c-3 1-5 0-7-2M3 17v2h18v-2M11 11l1.500-1.500M13.500 12.500 15 11', sapatos: 'M3 7c3 3 6 3 9 5s5 2 9 3v3h-9l-4-3-1 3H3z', sandalias: 'M3 18c5 0 9-1 18-1v2H3zM6 18c0-5 2-8 4-8M10 17c2-5 5-5 8 0M10 10c1 3 3 4 5 4',
+  mais: 'M12 5v14M5 12h14', menos: 'M5 12h14', x: 'm6 6 12 12M18 6 6 18', check: 'm5 12 5 5 9-10', lixo: 'M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13', editar: 'M4 20l1-5L16 4l4 4L9 19z', camera: 'M4 8h4l2-3h4l2 3h4v11H4zM12 10a3.500 3.500 0 1 0 .1 0', corpo: 'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5M12 8a1.500 1.500 0 1 0 .1 0M12 11v6',
+  girar: 'M4 12a8 3.500 0 1 1 8 3.500M12 13l-2.500 2.500L12 18', regiao: 'M12 5a7 7 0 1 0 .1 0M12 2v5M12 17v5M2 12h5M17 12h5', gesto: 'M8 13V6a1.500 1.500 0 0 1 3 0v5M11 11V4.500a1.500 1.500 0 0 1 3 0V11M14 11V6a1.500 1.500 0 0 1 3 0v8c0 4-2 7-6 7-3 0-4-2-6-5l-1.500-3a1.500 1.500 0 0 1 2.500-1.500L8 13', filtro: 'M4 6h16M7 12h10M10 18h4', info: 'M12 3a9 9 0 1 0 .1 0M12 11v6M12 7.500v.1', seta: 'm9 6 6 6-6 6', busca: 'M11 4a7 7 0 1 0 .1 0M16 16l5 5', cabide: 'M12 9c0-2 2-2 2-4a2 2 0 0 0-4 0M12 9 3 16c-1 1 0 3 1 3h16c1 0 2-2 1-3z',
+};
+export function icon(name) {
+  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), p = document.createElementNS(s.namespaceURI, 'path');
+  s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('class', 'ico'); s.setAttribute('aria-hidden', 'true'); p.setAttribute('d', P[name] ?? P.info); s.append(p); return s;
+}
